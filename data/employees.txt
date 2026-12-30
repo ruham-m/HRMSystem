@@ -1,0 +1,5 @@
+1|Director|Abebe Bekele|1975-03-12|MALE|MBA, Strategic Management|22|2005-01-01|Managing Director|25000.0|0.0|30|4
+2|Manager|Sara Tesfaye|1985-07-04|FEMALE|BSc Accounting|15|2010-06-15|Finance Manager|14000.0|0.0|25|2
+3|TeamLeader|Daniel Hailu|1990-11-20|MALE|BSc Software Engineering|9|2016-09-01|Dev Team Lead|9500.0|0.0|22|5
+4|Expert|Hanna Mulu|1992-02-18|FEMALE|MSc Data Science|7|2018-04-10|Senior Analyst|11000.0|0.0|22|0
+5|StaffWorker|Yonas Girma|1998-05-30|MALE|Diploma in Logistics|3|2022-02-01|Store Keeper|3500.0|0.0|20|1
